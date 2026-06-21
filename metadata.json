@@ -1,0 +1,6 @@
+{
+  "name": "CasaForge AI",
+  "description": "Herramienta avanzada de diseño arquitectónico 2D/3D con simulación de sustentabilidad y construcción pasiva paso a paso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
